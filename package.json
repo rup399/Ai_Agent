@@ -1,0 +1,16 @@
+{
+  "name": "aiagent",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "AiAgent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.47.0",
+    "readline-sync": "^1.4.10"
+  }
+}
