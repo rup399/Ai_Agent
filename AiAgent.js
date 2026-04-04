@@ -1,7 +1,9 @@
 import { GoogleGenAI } from "@google/genai";
 import readlineSync from 'readline-sync';
+import dotenv from 'dotenv';
+dotenv.config();
 
-const ai = new GoogleGenAI({apiKey: "AIzaSyCCg1JQZmb5ZSxwTa_WVyB8fF8OofP_Qe0"});
+const ai = new GoogleGenAI({apiKey: process.env.API_KEY});
 const History = [];
 
 function sum({num1, num2}){
